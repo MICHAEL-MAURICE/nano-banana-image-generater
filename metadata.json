@@ -1,0 +1,5 @@
+{
+  "name": "Nano Trend Generator",
+  "description": "Generate images based on the latest visual trends using Gemini's Nano Banana image editing technology. Select a trend, and watch a new visual concept come to life.",
+  "requestFramePermissions": []
+}
